@@ -1,9 +1,48 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Codicu AI</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codiku AI - Image Generator</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Welcome to Codicu AI</h1>
+  <header>
+    <h2>Codiku AI</h2>
+    <span>AI Image Studio</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="tag">YOUR AI CREATIVE STUDIO</p>
+      <h1>Imagine it.<br><span>Create it.</span></h1>
+      <p>Turn your imagination into stunning AI images.</p>
+
+      <div class="generator">
+        <label for="prompt">Describe your imagination</label>
+        <textarea id="prompt" placeholder="A cinematic portrait of a person in a futuristic city..."></textarea>
+
+        <label for="style">Choose image style</label>
+        <select id="style">
+          <option>Realistic</option>
+          <option>3D Art</option>
+          <option>Anime</option>
+          <option>Digital Art</option>
+          <option>Cinematic</option>
+        </select>
+
+        <label for="imageUpload">Upload reference image (optional)</label>
+        <input type="file" id="imageUpload" accept="image/*">
+
+        <button id="generateBtn">Generate Image ✨</button>
+        <p id="status"></p>
+        <div id="result"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Codiku AI. All rights reserved.</footer>
+  <script src="script.js"></script>
 </body>
 </html>
