@@ -1,2 +1,2 @@
-# Codicu
-CODICu
+# codiku
+codiku
